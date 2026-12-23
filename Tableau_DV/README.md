@@ -1,30 +1,30 @@
-\# Tableau Data Visualisation
+# Tableau Data Visualisation
 
 
 
-\## Marine Biodiversity Risk Assessment and Mitigation Prioritization System
+## Marine Biodiversity Risk Assessment and Mitigation Prioritization System
 
 
 
-\### Overview
+### Overview
 
 This module presents an interactive Tableau dashboard to explore marine biodiversity observations and their associated environmental conditions.
 
 
 
-\### Dataset
+### Dataset
 
-\- File: `Marine\_Biodiversity\_Cleaned.csv`
+- File: `Marine\_Biodiversity\_Cleaned.csv`
 
-\- Total records: 2,508
+- Total records: 2,508
 
-\- Total fields: 173
+- Total fields: 173
 
-\- Includes species observations, geographic coordinates, observation years and environmental variables.
+- Includes species observations, geographic coordinates, observation years and environmental variables.
 
 
 
-\### Dashboard Worksheets
+### Dashboard Worksheets
 
 
 
@@ -42,43 +42,43 @@ This module presents an interactive Tableau dashboard to explore marine biodiver
 
 
 
-\### Dashboard Features
+### Dashboard Features
 
-\- Interactive species filter.
+- Interactive species filter.
 
-\- Interactive country filter.
+- Interactive country filter.
 
-\- Consistent species colour coding.
+- Consistent species colour coding.
 
-\- Geographic and environmental visualisations.
+- Geographic and environmental visualisations.
 
-\- Data quality indicators.
-
-
-
-\### Tools Used
-
-\- Tableau Public
-
-\- CSV dataset
+- Data quality indicators.
 
 
 
-\### Important Limitations
+### Tools Used
 
-\- Occurrence records represent observations, not actual population abundance.
+- Tableau Public
 
-\- Temporal changes in recorded observations do not necessarily represent population growth or decline.
-
-\- Environmental measurements may contain missing or extreme values.
-
-\- Bathymetry and shore-distance patterns should not be interpreted as complete habitat preferences.
-
-\- The dashboard provides exploratory visualisation and does not independently establish species-level risk.
+- CSV dataset
 
 
 
-\### How to Open
+### Important Limitations
+
+- Occurrence records represent observations, not actual population abundance.
+
+- Temporal changes in recorded observations do not necessarily represent population growth or decline.
+
+- Environmental measurements may contain missing or extreme values.
+
+- Bathymetry and shore-distance patterns should not be interpreted as complete habitat preferences.
+
+- The dashboard provides exploratory visualisation and does not independently establish species-level risk.
+
+
+
+### How to Open
 
 Open `Marine\_Biodiversity\_Dashboard.twbx` using Tableau Public or a compatible Tableau Desktop application.
 
