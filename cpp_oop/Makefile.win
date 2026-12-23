@@ -1,0 +1,46 @@
+# Project: MarineBiodiversitySystem
+# Makefile created by Embarcadero Dev-C++ 6.3
+
+CPP      = g++.exe
+CC       = gcc.exe
+WINDRES  = windres.exe
+OBJ      = tests/main.o src/CSVReader.o src/MarineSystem.o src/Mitigation.o src/Organism.o src/RiskAssessment.o src/Stressor.o
+LINKOBJ  = tests/main.o src/CSVReader.o src/MarineSystem.o src/Mitigation.o src/Organism.o src/RiskAssessment.o src/Stressor.o
+LIBS     = -L"C:/Program Files (x86)/Embarcadero/Dev-Cpp/TDM-GCC-64/lib" -L"C:/Program Files (x86)/Embarcadero/Dev-Cpp/TDM-GCC-64/x86_64-w64-mingw32/lib" -static-libgcc
+INCS     = -I"C:/Program Files (x86)/Embarcadero/Dev-Cpp/TDM-GCC-64/include" -I"C:/Program Files (x86)/Embarcadero/Dev-Cpp/TDM-GCC-64/x86_64-w64-mingw32/include" -I"C:/Program Files (x86)/Embarcadero/Dev-Cpp/TDM-GCC-64/lib/gcc/x86_64-w64-mingw32/9.2.0/include"
+CXXINCS  = -I"C:/Program Files (x86)/Embarcadero/Dev-Cpp/TDM-GCC-64/include" -I"C:/Program Files (x86)/Embarcadero/Dev-Cpp/TDM-GCC-64/x86_64-w64-mingw32/include" -I"C:/Program Files (x86)/Embarcadero/Dev-Cpp/TDM-GCC-64/lib/gcc/x86_64-w64-mingw32/9.2.0/include" -I"C:/Program Files (x86)/Embarcadero/Dev-Cpp/TDM-GCC-64/lib/gcc/x86_64-w64-mingw32/9.2.0/include/c++"
+BIN      = MarineBiodiversitySystem.exe
+CXXFLAGS = $(CXXINCS) 
+CFLAGS   = $(INCS) 
+DEL      = C:\Program Files (x86)\Embarcadero\Dev-Cpp\DevCpp.exe INTERNAL_DEL
+
+.PHONY: all all-before all-after clean clean-custom
+
+all: all-before $(BIN) all-after
+
+clean: clean-custom
+	${DEL} $(OBJ) $(BIN)
+
+$(BIN): $(OBJ)
+	$(CPP) $(LINKOBJ) -o $(BIN) $(LIBS)
+
+tests/main.o: tests/main.cpp
+	$(CPP) -c tests/main.cpp -o tests/main.o $(CXXFLAGS)
+
+src/CSVReader.o: src/CSVReader.cpp
+	$(CPP) -c src/CSVReader.cpp -o src/CSVReader.o $(CXXFLAGS)
+
+src/MarineSystem.o: src/MarineSystem.cpp
+	$(CPP) -c src/MarineSystem.cpp -o src/MarineSystem.o $(CXXFLAGS)
+
+src/Mitigation.o: src/Mitigation.cpp
+	$(CPP) -c src/Mitigation.cpp -o src/Mitigation.o $(CXXFLAGS)
+
+src/Organism.o: src/Organism.cpp
+	$(CPP) -c src/Organism.cpp -o src/Organism.o $(CXXFLAGS)
+
+src/RiskAssessment.o: src/RiskAssessment.cpp
+	$(CPP) -c src/RiskAssessment.cpp -o src/RiskAssessment.o $(CXXFLAGS)
+
+src/Stressor.o: src/Stressor.cpp
+	$(CPP) -c src/Stressor.cpp -o src/Stressor.o $(CXXFLAGS)

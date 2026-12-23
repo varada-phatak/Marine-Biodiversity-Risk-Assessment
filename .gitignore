@@ -1,0 +1,33 @@
+# Python cache
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# IDE files
+.vscode/
+.idea/
+
+# Temporary files
+*.tmp
+*.log
+.DS_Store
+Thumbs.db
+
+# Tableau temporary files
+*.hyper.tmp
+
+# Original and intermediate datasets (kept locally)
+original dataset and work/
+
+# C++ compiled files
+*.o
+*.exe
+
+# Temporary build files
+*.obj
+*.bak
