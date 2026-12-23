@@ -1,8 +1,8 @@
-\# Marine Biodiversity Risk Assessment and Mitigation Prioritization System
+# Marine Biodiversity Risk Assessment and Mitigation Prioritization System
 
 
 
-\## Project Overview
+## Project Overview
 
 
 
@@ -14,61 +14,61 @@ The system uses marine observation data to organise species information, impleme
 
 
 
-\## Project Objectives
+## Project Objectives
 
 
 
-\- Organise and manage marine biodiversity observation records.
+- Organise and manage marine biodiversity observation records.
 
-\- Implement fundamental data structures for efficient data organisation and retrieval.
+- Implement fundamental data structures for efficient data organisation and retrieval.
 
-\- Apply OOP concepts to marine organism and risk-management models.
+- Apply OOP concepts to marine organism and risk-management models.
 
-\- Explore geographical, temporal and environmental patterns.
+- Explore geographical, temporal and environmental patterns.
 
-\- Demonstrate a structured mitigation prioritisation workflow.
-
-
-
-\## Technologies Used
+- Demonstrate a structured mitigation prioritisation workflow.
 
 
 
-\- Python
-
-\- C++
-
-\- Tableau Public
-
-\- Pandas and NumPy
-
-\- Git and GitHub
+## Technologies Used
 
 
 
-\## Project Modules
+- Python
+
+- C++
+
+- Tableau Public
+
+- Pandas and NumPy
+
+- Git and GitHub
 
 
 
-\### 1. Python – Data Structures
+## Project Modules
+
+
+
+### 1. Python – Data Structures
 
 Includes implementations of:
 
-\- Linked List
+- Linked List
 
-\- Stack
+- Stack
 
-\- Queue
+- Queue
 
-\- Hash Table
+- Hash Table
 
-\- Graph
+- Graph
 
-\- Binary Search Tree
+- Binary Search Tree
 
-\- Max Heap
+- Max Heap
 
-\- Species Manager
+- Species Manager
 
 
 
@@ -76,69 +76,69 @@ Includes unit tests and an interactive Jupyter Notebook.
 
 
 
-\### 2. C++ – Object-Oriented Programming
+### 2. C++ – Object-Oriented Programming
 
 Demonstrates:
 
-\- Classes and Objects
+- Classes and Objects
 
-\- Inheritance
+- Inheritance
 
-\- Polymorphism
+- Polymorphism
 
-\- Encapsulation
+- Encapsulation
 
-\- Virtual Functions
+- Virtual Functions
 
-\- CSV File Handling
+- CSV File Handling
 
-\- Risk Assessment and Mitigation Prioritisation
+- Risk Assessment and Mitigation Prioritisation
 
 
 
-\### 3. Tableau – Data Visualisation
+### 3. Tableau – Data Visualisation
 
 Includes an interactive dashboard containing:
 
-\- Species Distribution
+- Species Distribution
 
-\- Geographic Distribution
+- Geographic Distribution
 
-\- Temporal Trends
+- Temporal Trends
 
-\- Environmental Conditions
+- Environmental Conditions
 
-\- Marine Depth and Shore Distance
+- Marine Depth and Shore Distance
 
-\- Data Quality Overview
+- Data Quality Overview
 
 
 
-\## Dataset
+## Dataset
 
 
 
 The cleaned dataset contains:
 
-\- 2,508 marine observation records
+- 2,508 marine observation records
 
-\- 173 fields
+- 173 fields
 
-\- Five represented scientific names
+- Five represented scientific names
 
 
 
 Species represented:
 
-\- Acropora cervicornis
+- Acropora cervicornis
 
-\- Chelonia mydas
+- Chelonia mydas
 
-\- Dugong dugon
+- Dugong dugon
 
-\- Rhincodon typus
+- Rhincodon typus
 
-\- Zostera marina
+- Zostera marina
 
 
 
@@ -196,59 +196,59 @@ marine diversity project/
 
 
 
-\## Testing and Validation
+## Testing and Validation
 
 
 
-\- Python data structure modules tested using unit tests.
+- Python data structure modules tested using unit tests.
 
-\- Jupyter Notebook verified using Restart and Run All.
+- Jupyter Notebook verified using Restart and Run All.
 
-\- C++ modules compiled and executed successfully.
+- C++ modules compiled and executed successfully.
 
-\- CSV reading and species record loading tested.
+- CSV reading and species record loading tested.
 
-\- Risk score validation and mitigation prioritisation tested.
+- Risk score validation and mitigation prioritisation tested.
 
-\- Tableau worksheets and dashboard filters verified.
-
-
-
-\## Important Scientific Limitations
+- Tableau worksheets and dashboard filters verified.
 
 
 
-\- Occurrence records indicate recorded observations, not population abundance.
-
-\- Observation counts cannot independently establish species population trends.
-
-\- Regional environmental indicators do not directly represent species-level risk.
-
-\- Some environmental values require further validation.
-
-\- Species–stressor relationships and risk scores used in the C++ demonstration are illustrative and require scientific validation.
-
-\- Mitigation prioritisation is a demonstration of the implemented decision workflow, not a validated ecological recommendation.
+## Important Scientific Limitations
 
 
 
-\## Future Scope
+- Occurrence records indicate recorded observations, not population abundance.
+
+- Observation counts cannot independently establish species population trends.
+
+- Regional environmental indicators do not directly represent species-level risk.
+
+- Some environmental values require further validation.
+
+- Species–stressor relationships and risk scores used in the C++ demonstration are illustrative and require scientific validation.
+
+- Mitigation prioritisation is a demonstration of the implemented decision workflow, not a validated ecological recommendation.
 
 
 
-\- Integrate scientifically validated species vulnerability and stressor datasets.
-
-\- Improve environmental data validation.
-
-\- Expand species and geographical coverage.
-
-\- Develop more robust risk assessment models.
-
-\- Integrate the Python, C++ and Tableau components into a unified workflow.
+## Future Scope
 
 
 
-\## Author
+- Integrate scientifically validated species vulnerability and stressor datasets.
+
+- Improve environmental data validation.
+
+- Expand species and geographical coverage.
+
+- Develop more robust risk assessment models.
+
+- Integrate the Python, C++ and Tableau components into a unified workflow.
+
+
+
+## Author
 
 
 
